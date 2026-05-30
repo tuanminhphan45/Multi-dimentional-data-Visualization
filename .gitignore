@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# uv
+uv.lock
+.python-version
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Submission artifacts (exclude duplicates)
+PhanNguyenTuanMinh_20252255M/
+*.zip
